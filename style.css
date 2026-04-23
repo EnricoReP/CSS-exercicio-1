@@ -1,0 +1,39 @@
+body {
+    text-align: center;
+    background-color: rgb(250, 194, 126);
+}
+
+.pl {
+    color: rgb(0, 139, 139);
+}
+
+#sec3 {
+    background-color: cyan;
+}
+
+.fin {
+    color: blue;
+}
+
+#em {
+    color: rgb(255, 0, 242);
+}
+
+footer {
+    background-color: black;
+    color: floralwhite;
+    height: 70px;
+}
+
+header {
+    background-color: black;
+    height: 70px;
+}
+
+a {
+    color: floralwhite;
+}
+
+#fin2 {
+    background-color: cadetblue;
+}
